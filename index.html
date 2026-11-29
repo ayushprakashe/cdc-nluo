@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Campus Development Committee at National Law University Odisha." />
+    <title>CDC NLUO — Campus Development Committee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="CDC NLUO home"><span class="brand-mark">C</span><span>CDC <b>NLUO</b></span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><span class="sr-only">Open menu</span></button>
+      <nav id="nav-links" class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#approach">Approach</a><a href="#contribute">Contribute</a><a class="nav-contact" href="mailto:cdc@nluo.ac.in">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-copy reveal">
+          <p class="eyebrow">National Law University Odisha · Cuttack</p>
+          <h1>Making space for<br /><em>what matters.</em></h1>
+          <p class="hero-lede">The Campus Development Committee is a student-driven committee working to help shape campus spaces around learning, connection, and shared purpose.</p>
+          <div class="hero-actions"><a class="button button-dark" href="#contribute">Share an idea <span>↘</span></a><a class="text-link" href="#about">Explore CDC <span>↓</span></a></div>
+        </div>
+        <div class="hero-art reveal delay-1" aria-label="Abstract campus plan illustration">
+          <div class="sun">CDC</div><div class="arch arch-one"></div><div class="arch arch-two"></div><div class="floor-line"></div>
+          <p class="art-note">A campus is more than a collection of buildings.<br />It is an environment for becoming.</p>
+        </div>
+      </section>
+
+      <section id="about" class="intro section-pad">
+        <div class="section-label reveal"><span>01</span><p>Our remit</p></div>
+        <div class="intro-content reveal delay-1">
+          <p class="large-copy">CDC brings a campus perspective to the <em>planning, execution, and management</em> of development work at NLUO.</p>
+          <p class="body-copy">The Committee’s public description identifies an interest in aligning campus spaces with educational goals, while considering finance, sustainability, accessibility, and input from the university community. This website reflects that published overview; it does not list current projects or committee membership because those details were not found on the public CDC page.</p>
+          <a class="source-link" href="https://nluo.ac.in/student-committee-and-societies/" target="_blank" rel="noreferrer">Read the NLUO committee profile <span>↗</span></a>
+        </div>
+      </section>
+
+      <section id="approach" class="principles section-pad">
+        <div class="section-label reveal"><span>02</span><p>Design principles</p></div>
+        <div class="principle-list">
+          <article class="principle reveal"><span>01</span><div><h2>Purpose before form</h2><p>Spaces should support the learning, research, and campus life they are intended to hold.</p></div><i>↗</i></article>
+          <article class="principle reveal"><span>02</span><div><h2>Open to every body</h2><p>Accessibility and usability belong in the first conversation, not at the end of a plan.</p></div><i>↗</i></article>
+          <article class="principle reveal"><span>03</span><div><h2>Built to adapt</h2><p>Thoughtful campus decisions leave room for the people, needs, and ideas that come next.</p></div><i>↗</i></article>
+          <article class="principle reveal"><span>04</span><div><h2>Better together</h2><p>Listening across students, faculty, staff, experts, and the wider community strengthens every proposal.</p></div><i>↗</i></article>
+        </div>
+      </section>
+
+      <section class="manifesto section-pad">
+        <p class="eyebrow reveal">A shared environment</p>
+        <h2 class="reveal delay-1">A living campus<br />needs <em>living ideas.</em></h2>
+        <div class="manifesto-details reveal delay-2"><p>Great campus environments are not only constructed. They are continually observed, questioned, cared for, and reimagined by the people who use them.</p><a class="button button-light" href="#contribute">Add your perspective <span>↘</span></a></div>
+      </section>
+
+      <section id="contribute" class="contribute section-pad">
+        <div class="contribute-heading reveal"><div class="section-label"><span>03</span><p>Idea register</p></div><h2>Notice something<br />worth improving?</h2><p>Share a campus idea with CDC. Submissions are saved to this project’s local database for review by the site administrator.</p></div>
+        <form id="idea-form" class="idea-form reveal delay-1" novalidate>
+          <div class="form-row"><label>Full name<input name="name" autocomplete="name" required placeholder="Your name" /></label><label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com" /></label></div>
+          <label>Area of interest<select name="category" required><option value="" selected disabled>Select an area</option><option>Accessibility</option><option>Learning spaces</option><option>Outdoor / shared spaces</option><option>Sustainability</option><option>Campus services</option><option>Other</option></select></label>
+          <label>Your idea<textarea name="suggestion" required minlength="12" maxlength="2000" placeholder="Describe what you have noticed and what could make it better."></textarea></label>
+          <div class="form-footer"><p>Your submission is not a promise of action. Please do not include sensitive personal information.</p><button class="button button-dark" type="submit">Submit idea <span>↗</span></button></div>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="contact-strip reveal"><p>For official enquiries, reach the committee at</p><a href="mailto:cdc@nluo.ac.in">cdc@nluo.ac.in <span>↗</span></a></section>
+    </main>
+    <footer><a class="brand" href="#top"><span class="brand-mark">C</span><span>CDC <b>NLUO</b></span></a><p>Campus Development Committee · National Law University Odisha</p><p><a href="https://nluo.ac.in/" target="_blank" rel="noreferrer">NLUO official website ↗</a></p></footer>
+    <script src="/app.js"></script>
+  </body>
+</html>
